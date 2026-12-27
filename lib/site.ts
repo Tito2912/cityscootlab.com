@@ -46,6 +46,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: string;
     quickAnswer: string;
     nextSteps: string;
+    affiliateNotice: string;
   }
 > = {
   en: {
@@ -54,7 +55,7 @@ export const UI_TRANSLATIONS: Record<
     compare: 'Compare',
     blog: 'Blog',
     about: 'About',
-    methodology: 'How we test',
+    methodology: 'Our method',
     sources: 'Sources',
     contact: 'Contact',
     legal: 'Legal notice',
@@ -70,6 +71,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Jump to',
     quickAnswer: 'Quick answer',
     nextSteps: 'Next steps',
+    affiliateNotice: 'Affiliate links: we may earn a commission at no extra cost to you.',
   },
   fr: {
     deals: 'Offres',
@@ -93,6 +95,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Aller à',
     quickAnswer: 'Réponse rapide',
     nextSteps: 'Pour aller plus loin',
+    affiliateNotice: 'Liens affiliés : nous pouvons toucher une commission, sans surcoût pour vous.',
   },
   es: {
     deals: 'Ofertas',
@@ -116,6 +119,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Saltar a',
     quickAnswer: 'Respuesta rápida',
     nextSteps: 'Siguientes pasos',
+    affiliateNotice: 'Enlaces de afiliado: podemos recibir una comisión, sin coste adicional para ti.',
   },
   de: {
     deals: 'Deals',
@@ -139,6 +143,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Springe zu',
     quickAnswer: 'Kurzantwort',
     nextSteps: 'Nächste Schritte',
+    affiliateNotice: 'Affiliate-Links: Wir können eine Provision erhalten, ohne Mehrkosten für dich.',
   },
 };
 

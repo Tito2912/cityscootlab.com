@@ -40,15 +40,13 @@ export function ArticleLayout({ post }: { post: Post }) {
             </section>
           ) : null}
 
-          {/* MDX content */}
-          <div className="stack">{post.content}</div>
-
           {/* CTA */}
           {post.cta ? (
             <CTABox title={post.cta.title} body={post.cta.body} buttonLabel={post.cta.buttonLabel} buttonHref={post.cta.buttonHref} />
           ) : null}
 
-          {post.cta ? <hr className="hr" /> : null}
+          {/* MDX content */}
+          <div className="stack">{post.content}</div>
 
           {/* FAQ */}
           {post.faq?.length ? <FAQ items={post.faq} /> : null}

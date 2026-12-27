@@ -24,6 +24,8 @@ export function SiteHeader() {
   }, [pathname]);
 
   return (
+    <>
+    <p className="affiliate-note">{t.affiliateNotice}</p>
     <header className="header">
       <div className="header-inner">
         <Link aria-label={SITE.brandName} className="brand" href={home}>
@@ -79,5 +81,6 @@ export function SiteHeader() {
         </div>
       </div>
     </header>
+    </>
   );
 }
