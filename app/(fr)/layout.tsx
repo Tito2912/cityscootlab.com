@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Offres, avis et guides de trottinettes isinwheel : code ISW50, top picks, comparatifs et conseils d’achat.',
+    'Offres, avis et guides de trottinettes isinwheel : code NEW20, top picks, comparatifs et conseils d’achat.',
   metadataBase: new URL(SITE.baseUrl),
   other: { 'verify-admitad': '2e25bfb20e' },
   icons: {

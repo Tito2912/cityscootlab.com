@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'isinwheel scooter deals, reviews and commuter guides: coupon ISW50 tips, top picks, comparisons, and practical buying advice.',
+    'isinwheel scooter deals, reviews and commuter guides: coupon NEW20 tips, top picks, comparisons, and practical buying advice.',
   metadataBase: new URL(SITE.baseUrl),
   other: { 'verify-admitad': '2e25bfb20e' },
   icons: {

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Ofertas y reseñas de scooters isinwheel: cupón ISW50, selecciones, comparativas y consejos de compra.',
+    'Ofertas y reseñas de scooters isinwheel: cupón NEW20, selecciones, comparativas y consejos de compra.',
   metadataBase: new URL(SITE.baseUrl),
   other: { 'verify-admitad': '2e25bfb20e' },
   icons: {

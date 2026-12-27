@@ -26,11 +26,6 @@ function isAmazonShort(hostname: string): boolean {
   return h === 'amzn.to' || h === 'www.amazon.fr';
 }
 
-function ensureIsinwheelRef(url: URL): URL {
-  if (!url.searchParams.get('ref')) url.searchParams.set('ref', 'hdgyzzxp');
-  return url;
-}
-
 export function SmartLink({ href, rel, ...props }: Props) {
   if (!href) return <a rel={rel} {...props} />;
 
@@ -46,8 +41,7 @@ export function SmartLink({ href, rel, ...props }: Props) {
   try {
     const url = new URL(href);
     const shouldMarkAffiliate = isImpactAffiliate(url.hostname) || isAmazonShort(url.hostname) || isIsinwheelCom(url.hostname);
-    const finalUrl = isIsinwheelCom(url.hostname) ? ensureIsinwheelRef(url) : url;
-    const finalHref = finalUrl.toString();
+    const finalHref = url.toString();
 
     if (shouldMarkAffiliate) {
       const finalRel = mergeRel(rel, ['nofollow', 'sponsored', 'noopener', 'noreferrer']);

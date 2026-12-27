@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'isinwheel Scooter-Deals, Reviews und Pendler-Guides: Gutschein ISW50, Top-Picks, Vergleiche und Kaufberatung.',
+    'isinwheel Scooter-Deals, Reviews und Pendler-Guides: Gutschein NEW20, Top-Picks, Vergleiche und Kaufberatung.',
   metadataBase: new URL(SITE.baseUrl),
   other: { 'verify-admitad': '2e25bfb20e' },
   icons: {

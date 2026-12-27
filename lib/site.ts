@@ -16,10 +16,10 @@ export const SITE = {
 export type Lang = (typeof SITE.supportedLangs)[number];
 
 export const AFFILIATE: Record<Lang, { label: string; url: string }> = {
-  en: { label: 'Shop deals', url: 'https://www.isinwheel.com/?ref=hdgyzzxp' },
+  en: { label: 'Shop deals', url: 'https://isinwheelfr.sjv.io/vPdnrA' },
   fr: { label: 'Voir les offres', url: 'https://isinwheelfr.sjv.io/c/6464691/3270712/15812' },
-  es: { label: 'Ver ofertas', url: 'https://www.isinwheel.com/?ref=hdgyzzxp' },
-  de: { label: 'Angebote ansehen', url: 'https://www.isinwheel.com/?ref=hdgyzzxp' },
+  es: { label: 'Ver ofertas', url: 'https://isinwheelfr.sjv.io/vPdnrA' },
+  de: { label: 'Angebote ansehen', url: 'https://isinwheelfr.sjv.io/vPdnrA' },
 };
 
 export const UI_TRANSLATIONS: Record<
@@ -71,7 +71,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Jump to',
     quickAnswer: 'Quick answer',
     nextSteps: 'Next steps',
-    affiliateNotice: 'Affiliate links: we may earn a commission at no extra cost to you.',
+    affiliateNotice: 'Affiliate links: we may earn a commission at no extra cost to you. Store links open isinwheel.fr, which only delivers to mainland France.',
   },
   fr: {
     deals: 'Offres',
@@ -119,7 +119,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Saltar a',
     quickAnswer: 'Respuesta rápida',
     nextSteps: 'Siguientes pasos',
-    affiliateNotice: 'Enlaces de afiliado: podemos recibir una comisión, sin coste adicional para ti.',
+    affiliateNotice: 'Enlaces de afiliado: podemos recibir una comisión, sin coste adicional para ti. Los enlaces de tienda abren isinwheel.fr, que solo entrega en la Francia metropolitana.',
   },
   de: {
     deals: 'Deals',
@@ -143,7 +143,7 @@ export const UI_TRANSLATIONS: Record<
     jumpTo: 'Springe zu',
     quickAnswer: 'Kurzantwort',
     nextSteps: 'Nächste Schritte',
-    affiliateNotice: 'Affiliate-Links: Wir können eine Provision erhalten, ohne Mehrkosten für dich.',
+    affiliateNotice: 'Affiliate-Links: Wir können eine Provision erhalten, ohne Mehrkosten für dich. Shop-Links öffnen isinwheel.fr, das nur auf das französische Festland liefert.',
   },
 };
 
