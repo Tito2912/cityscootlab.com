@@ -23,7 +23,7 @@ function isImpactAffiliate(hostname: string): boolean {
 
 function isAmazonShort(hostname: string): boolean {
   const h = hostname.toLowerCase();
-  return h === 'amzn.to';
+  return h === 'amzn.to' || h === 'www.amazon.fr';
 }
 
 function ensureIsinwheelRef(url: URL): URL {
