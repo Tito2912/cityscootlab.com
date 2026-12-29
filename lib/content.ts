@@ -3,6 +3,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import { compileMDX } from 'next-mdx-remote/rsc';
 import { SmartLink } from '@/components/SmartLink';
+import { YouTubeVideo } from '@/components/YouTubeVideo';
 import type { Post, PostType } from '@/lib/types';
 import type { TocHeading } from '@/components/TableOfContents';
 import { SITE } from '@/lib/site';
@@ -343,6 +344,7 @@ export async function getPostByRouteSegments(segments: string[]): Promise<Post |
     source: mdxSource,
     components: {
       a: SmartLink,
+      YouTubeVideo,
     },
     options: {
       parseFrontmatter: false,
