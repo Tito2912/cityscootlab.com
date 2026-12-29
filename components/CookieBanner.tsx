@@ -99,7 +99,7 @@ export function CookieBanner() {
         <button className="btn-primary" onClick={() => set('accepted')} type="button">
           {t.accept}
         </button>
-        <button className="btn" onClick={() => set('refused')} type="button">
+        <button className="btn-primary" onClick={() => set('refused')} type="button">
           {t.refuse}
         </button>
       </div>
